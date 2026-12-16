@@ -34,7 +34,7 @@ function practiceDetail(p){app.innerHTML='<article class="case practice-detail">
 const categoryEntries=[
  {id:'work',title:'项目',en:'Design Projects',desc:'完整案例 · 研究与设计',image:'assets/cover-3.webp',count:'5 个案例'},
  {id:'experiments',title:'小型探索',en:'Design Explorations',desc:'创意实验 · 概念与原型',image:'assets/experiment-10.webp',count:'3 个探索'},
- {id:'app-ui',title:'App 与 UI 设计',en:'App & UI Design',desc:'界面 · 图标 · 组件 · 可运行原型',image:'assets/page-09.webp',count:uiCases.length+' 组 UI / 3 个原型'},
+ {id:'app-ui',title:'App 与 UI 设计',en:'App & UI Design',desc:'界面 · 图标 · 组件 · 可运行原型',image:'assets/page-09.webp',count:uiCases.length+' 组 UI / 4 个演示'},
  {id:'practice',title:'实习与实践项目',en:'Experience & Practice',desc:'企业实践 · 课题研究 · 独立实践',count:'4 项经历'}
 ];
 function workSection(){return '<section class="section work" id="work"><div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>项目</h2></div><span id="result-count" aria-live="polite"></span></div><div class="filter-row"><span>按岗位方向浏览</span><div class="filters" aria-label="按岗位方向筛选项目">'+roles.map(x=>'<button data-filter="'+x+'" aria-pressed="false">'+x+'</button>').join('')+'</div></div><div class="project-grid"></div></section>'}
