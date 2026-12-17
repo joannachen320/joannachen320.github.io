@@ -3,3 +3,61 @@
 
 /* Fit the full transparent artwork inside each fixed-ratio tile. */
 .garden-character-stage .garden-image-button{display:block;position:relative;aspect-ratio:1;width:100%;height:auto}.garden-character-stage .garden-image-button img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;max-width:100%;max-height:100%}
+
+
+/* Touch the Garden case-study evidence: large, responsive, authentic imagery. */
+.garden-project-content{--garden-green:#145a43;--garden-line:#d8dfce;--garden-cream:#f6f1df}
+.garden-project-section{min-width:0}
+.garden-project-section .section-heading h2,.garden-project-section .eyebrow{color:#174d39}
+.garden-lead{max-width:78ch;line-height:1.9;color:var(--muted);font-size:15px;margin:0 0 22px}
+.garden-photo-grid,.garden-process-grid,.garden-pictogram-grid,.garden-competitor-grid,.garden-insight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0}
+.garden-photo-grid.two,.garden-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.garden-photo-grid .garden-image-button,.garden-competitor-grid .garden-image-button,.garden-process-grid .garden-image-button{aspect-ratio:4/3;background:#f0eee6}
+.garden-photo-grid img,.garden-competitor-grid img,.garden-process-grid img{height:100%;width:100%;object-fit:contain}
+.garden-pictogram-grid .garden-image-button{aspect-ratio:1;background:#111}
+.garden-pictogram-grid img{height:100%;width:100%;object-fit:contain}
+.garden-process-grid .garden-image-button{background:#fff}
+.garden-process-wide{grid-column:1/-1}
+.garden-process-wide .garden-image-button{aspect-ratio:auto;background:#fff;border:1px solid #d8dfce}
+.garden-process-wide img{width:100%;height:auto;max-height:480px;object-fit:contain}
+.garden-wide-image{max-width:850px;margin:18px auto}
+.garden-wide-image img{max-height:650px;object-fit:contain;background:#fff}
+.garden-character-stage{padding:10px;background:#f1f4ec}
+.garden-project-content .garden-figure figcaption{font-size:13px;color:#59665b}
+.garden-product-hero{display:grid;grid-template-columns:1.7fr 1fr;gap:14px;align-items:start}
+.garden-product-hero>div{display:grid;gap:14px}
+.garden-product-hero .garden-image-button{background:#151515;aspect-ratio:4/3}
+.garden-product-hero img{width:100%;height:100%;object-fit:contain}
+.garden-product-hero>div .garden-image-button{aspect-ratio:16/9}
+.garden-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.garden-metrics>div{padding:20px;background:#e6ece0;border:1px solid #d0dcc8;border-radius:12px;display:flex;flex-direction:column}
+.garden-metrics b{font-size:clamp(24px,4vw,40px);line-height:1.15;color:#174d39}
+.garden-metrics span{font-size:13px;color:#526250;margin-top:7px}
+.garden-more{border:1px solid #d8dfce;border-radius:12px;background:#fffefa;margin-top:18px;padding:14px}
+.garden-more summary{cursor:pointer;font-weight:650;color:#174d39;font-size:14px}
+.garden-more .garden-photo-grid{margin-bottom:0}
+.garden-insight,.garden-competitor-grid article,.garden-callout{padding:18px;border:1px solid #d8dfce;border-radius:12px;background:#fffefa;min-width:0}
+.garden-insight h3,.garden-competitor-grid h3,.garden-callout h3{font-size:17px;line-height:1.4;margin:0 0 8px}
+.garden-insight p,.garden-competitor-grid p,.garden-callout p{font-size:14px;line-height:1.8;color:#566153;margin:0}
+.garden-competitor-grid article{padding:10px}
+.garden-competitor-grid h3{margin-top:12px}
+.garden-competitor-grid .garden-inference{margin-top:12px;border-top:1px solid #d8dfce;padding-top:12px}
+.garden-callout{border-left:4px solid #4f8663;background:#e9eee3}
+.garden-flow{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:24px 0 10px}
+.garden-flow div{flex:1;text-align:center;padding:16px 8px;background:#e5ebde;border-radius:10px;font-size:14px;font-weight:650;min-width:0}
+.garden-flow span{color:#35684a}
+.garden-test-bars{display:grid;gap:12px;margin:20px 0}
+.garden-test-bars>div{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:10px;font-size:13px}
+.garden-bar{display:flex;overflow:hidden;border-radius:8px;min-height:44px}
+.garden-bar span{display:flex;align-items:center;justify-content:center;text-align:center;background:#185a43;color:#fff;padding:5px;min-width:0}
+.garden-bar span:nth-child(2){background:#93b69a;color:#173b2c}
+.garden-bar span:nth-child(3){background:#f0d7a5;color:#3e3525}
+.garden-testing-feature>.garden-figure .garden-image-button{max-height:550px;background:#eee9dc}
+.garden-testing-feature>.garden-figure img{max-height:550px;object-fit:contain}
+.garden-project-content .garden-model-grid img{max-height:340px;object-fit:contain;background:#f0eee6}
+.garden-case .garden-pictogram-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.garden-case .garden-character-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.garden-case .garden-character-label{align-items:baseline}
+@media(max-width:850px){.garden-photo-grid,.garden-pictogram-grid,.garden-competitor-grid,.garden-insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.garden-product-hero{grid-template-columns:1fr}.garden-product-hero>div{grid-template-columns:1fr 1fr}.garden-case .garden-character-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:540px){.garden-photo-grid,.garden-photo-grid.two,.garden-competitor-grid,.garden-insight-grid,.garden-process-grid{grid-template-columns:1fr}.garden-case .garden-character-grid,.garden-case .garden-pictogram-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.garden-test-bars>div{grid-template-columns:1fr}.garden-flow{display:grid;grid-template-columns:1fr;gap:5px}.garden-flow span{text-align:center;transform:rotate(90deg)}.garden-metrics{gap:6px}.garden-metrics>div{padding:12px 7px}.garden-metrics span{font-size:11px}.garden-product-hero>div{grid-template-columns:1fr}.garden-process-wide{grid-column:auto}}
+.garden-bridge{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.garden-bridge article{padding:12px;border:1px solid #d8dfce;border-radius:12px;background:#fffefa}.garden-bridge article>div{display:grid;grid-template-columns:1fr 1fr;gap:6px}.garden-bridge .garden-image-button{aspect-ratio:1;background:#e8eee2}.garden-bridge img{height:100%;width:100%;object-fit:contain}.garden-bridge h3{font-size:15px;margin:12px 0 0}.garden-bridge p{font-size:12px;color:#526250;margin:4px 0 0}@media(max-width:600px){.garden-bridge{grid-template-columns:1fr}}
