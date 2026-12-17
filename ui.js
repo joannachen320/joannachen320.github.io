@@ -4,7 +4,7 @@ const E=(x,y,w,h,label)=>uiCrop('experiment-05',1800,1013,x,y,w,h,label);
 const B=(x,y,w,h,label)=>uiCrop('experiment-16',1800,982,x,y,w,h,label);
 const P=(n,x,y,w,h,label)=>uiCrop('page-'+String(n).padStart(2,'0'),2000,938,x,y,w,h,label);
 const uiCases=[
-{id:'eazy-aid',title:'EAZY-AID',name:'急救穿戴设备与配套 App',kind:'Mobile UI · Wearable UI',tag:'多端 UI / 状态设计',source:'#/experiment/eazy-aid',intro:'针对方形小屏与手机大屏分别组织信息：手表强调状态快速辨识，手机承担健康信息、导航和复杂任务的界面表达。',groups:[
+{id:'eazy-aid',title:'EAZY-AID',name:'急救穿戴设备与配套 App',kind:'Mobile UI · Wearable UI',tag:'多端 UI / V5.2 可交互原型',source:'#/experiment/eazy-aid',intro:'针对方形小屏与手机大屏分别组织信息：手表强调状态快速辨识，手机承担健康信息、导航和复杂任务的界面表达。',groups:[
 {title:'方形手表 · 高保真状态界面',layout:'square',items:[E(95,495,214,215,'实时状态'),E(459,503,209,215,'异常状态'),E(96,721,214,225,'倒计时状态'),E(460,722,211,224,'位置反馈')]},
 {title:'手机 App · 高保真核心界面',layout:'phone',items:[E(900,558,170,372,'引导页'),E(1080,558,172,372,'健康监测'),E(1260,558,170,372,'识别界面'),E(1446,558,85,184,'个人设置'),E(1532,558,86,184,'首页'),E(1619,558,86,184,'提示页'),E(1446,744,85,188,'引导详情'),E(1533,744,85,188,'报警状态'),E(1620,744,85,188,'数据趋势')]},
 {title:'手表 · 图标与低保真状态',layout:'wide',items:[E(94,270,705,176,'正常、异常、倒计时、位置 · 图形与文字')]},
@@ -32,10 +32,12 @@ function uiCard(c){
  const group=c.groups[0];
  const meta='<div class="ui-info"><small>'+c.kind+'</small><h3>'+c.name+' <span>↗</span></h3><p>'+c.title+' · '+c.tag+'</p></div>';
  if(c.demo)return '<article class="ui-recruit-card ui-live-card"><div class="ui-recruit-cover ui-web-cover" style="--cover-color:'+c.colors[0][1]+'"><div class="ui-live-preview" aria-hidden="true"><iframe src="'+c.demo+'" title="'+c.title+' 界面缩略预览" tabindex="-1" inert loading="lazy"></iframe></div></div><a class="ui-card-overlay" href="#/ui/'+c.id+'">'+meta+'</a></article>';
- return '<a class="ui-recruit-card" href="#/ui/'+c.id+'"><div class="ui-recruit-cover" style="--cover-color:'+(c.colors[0]?.[1]||'#776A57')+'"><div class="ui-cover-screens '+group.layout+'">'+group.items.slice(0,group.layout==='phone'?3:group.layout==='square'?3:2).map(uiImage).join('')+'</div></div>'+meta+'</a>';
+ return '<a class="ui-recruit-card" href="'+(c.id==='eazy-aid'?'/eazy-aid-ui/':'#/ui/'+c.id)+'"><div class="ui-recruit-cover" style="--cover-color:'+(c.colors[0]?.[1]||'#776A57')+'"><div class="ui-cover-screens '+group.layout+'">'+group.items.slice(0,group.layout==='phone'?3:group.layout==='square'?3:2).map(uiImage).join('')+'</div></div>'+meta+'</a>';
 }
 function uiCollection(){return uiProCollection()}
 function uiDetail(c){
+ if(c.id==='eazy-aid'){location.replace('/eazy-aid-ui/');return;}
+
  const all=c.groups.flatMap(g=>g.items);
  const next=uiCases[(uiCases.indexOf(c)+1)%uiCases.length];
  const groupHtml=c.groups.map(g=>'<section class="ui-detail-block"><div class="ui-block-head"><h2>'+g.title+'</h2><span>'+g.items.length+' 项</span></div><div class="ui-screens '+g.layout+'">'+g.items.map(s=>'<figure><button class="ui-screen-button" data-ui-screen="'+all.indexOf(s)+'" aria-label="放大'+s.label+'">'+uiImage(s)+'</button><figcaption>'+s.label+'</figcaption></figure>').join('')+'</div></section>').join('');
