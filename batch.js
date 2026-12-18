@@ -1,10 +1,10 @@
-const B='assets/batch/';
+const BATCH_ASSET_ROOT='assets/batch/';
 const batchSection=(id,kicker,title,inner)=>`<section class="section batch-section" id="${id}"><div class="batch-kicker">${kicker}</div><h2>${title}</h2>${inner}</section>`;
 const batchCards=(items)=>`<div class="batch-cards">${items.map(([a,b,c])=>`<article><small>${a}</small><h3>${b}</h3><p>${c}</p></article>`).join('')}</div>`;
 const batchFlow=(items)=>`<div class="batch-flow">${items.map(([a,b],i)=>`<div><small>${String(i+1).padStart(2,'0')}</small><strong>${a}</strong><p>${b}</p></div>`).join('')}</div>`;
 const batchTable=(head,rows)=>`<div class="batch-table-wrap"><table class="batch-table"><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(t=>`<td>${t}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const batchStats=(a)=>`<div class="batch-stats">${a.map(([v,l])=>`<div><strong>${v}</strong><span>${l}</span></div>`).join('')}</div>`;
-const batchGallery=(items,cls='')=>`<div class="batch-gallery ${cls}">${items.map(([src,cap])=>`<figure><button class="page-button" data-batch-src="${B+src}"><img src="${B+src}" alt="${cap}" loading="lazy"></button><figcaption>${cap}</figcaption></figure>`).join('')}</div>`;
+const batchGallery=(items,cls='')=>`<div class="batch-gallery ${cls}">${items.map(([src,cap])=>`<figure><button class="page-button" data-batch-src="${BATCH_ASSET_ROOT+src}"><img src="${BATCH_ASSET_ROOT+src}" alt="${cap}" loading="lazy"></button><figcaption>${cap}</figcaption></figure>`).join('')}</div>`;
 const batchNote=t=>`<p class="batch-note">${t}</p>`;
 function batchBind(){const n=[...document.querySelectorAll('[data-batch-src]')];n.forEach((b,i)=>b.onclick=()=>openGallery(n.map(x=>x.dataset.batchSrc),i,'原始设计资料'))}
 function verdantContent(){return batchSection('business-context','01 / Business context','三条产品线，三种不同的购买决策',batchStats([['3','业务线'],['2','团队汇报交付物'],['2025.12–26.02','项目周期']])+batchCards([['Procurement SaaS','ProCommercial','采购与运营负责人：采购流程效率、供需协作、成本控制。'],['Software services','Labs','CTO、创始人与技术决策者：交付能力、专业可信度和项目成果。'],['HR SaaS','TalentApp','中小企业 HR：招聘效率、易用性、成本。']]))+
